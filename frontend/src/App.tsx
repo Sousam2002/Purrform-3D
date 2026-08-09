@@ -1,9 +1,12 @@
-import { Button, Container, Stack, Typography } from '@mui/joy';
+import { Button, Container, Link, Stack, Typography } from '@mui/joy';
 import { useEffect, useState } from 'react';
 import { HeroCard, HeroTitle, PageShell } from './App.styles';
 import ImageUpload from './components/upload/ImageUpload';
+import ModelViewer from './components/viewer/ModelViewer';
 import { generateModel } from './services/modelService';
 import type { GenerateModelResponse } from './types/api';
+
+const SAMPLE_MODEL_URL = '/models/sample-cat.glb';
 
 function App() {
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
@@ -68,6 +71,8 @@ function App() {
     }
   };
 
+  const previewModelUrl = result ? SAMPLE_MODEL_URL : null;
+
   return (
     <PageShell>
       <Container maxWidth="md">
@@ -102,13 +107,30 @@ function App() {
             </Button>
 
             {result ? (
-              <Stack spacing={1}>
+              <Stack spacing={1.5}>
                 <Typography level="title-md">Generation result</Typography>
                 <Typography level="body-sm">Status: {result.status}</Typography>
                 <Typography level="body-sm">Message: {result.message}</Typography>
                 <Typography level="body-sm">Model URL: {result.modelUrl}</Typography>
+                <Typography level="body-xs">
+                  Viewer is currently using a local sample GLB until backend model
+                  generation produces a real renderable file.
+                </Typography>
+
+                <Link
+                  href={`http://localhost:8000${result.modelUrl}`}
+                  download
+                  underline="none"
+                  sx={{ alignSelf: 'flex-start' }}
+                >
+                  <Button size="sm" variant="soft">
+                    Download Generated Model
+                  </Button>
+                </Link>
               </Stack>
             ) : null}
+
+            <ModelViewer modelUrl={previewModelUrl} />
           </Stack>
         </HeroCard>
       </Container>

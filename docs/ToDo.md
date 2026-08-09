@@ -45,13 +45,13 @@
 - [x] Handle generation errors cleanly
 
 ## Milestone 6: 3D Model Viewer
-- [ ] Install React Three Fiber / Three.js dependencies
-- [ ] Create viewer component
-- [ ] Load `.glb` model
-- [ ] Add camera and lighting
-- [ ] Add orbit controls
-- [ ] Add loading and error states
-- [ ] Add download action
+- [x] Install React Three Fiber / Three.js dependencies
+- [x] Create viewer component
+- [x] Load `.glb` model
+- [x] Add camera and lighting
+- [x] Add orbit controls
+- [x] Add loading and error states
+- [x] Add download action
 
 ## Milestone 7: Job Status and Progress Tracking
 - [ ] Define generation status values
