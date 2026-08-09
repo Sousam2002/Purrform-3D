@@ -21,28 +21,28 @@
 - [x] Add loading and error UI states
 
 ## Milestone 3: Backend Setup
-- [ ] Create FastAPI project structure
-- [ ] Add environment settings
-- [ ] Configure CORS
-- [ ] Add health route
-- [ ] Add generate route
-- [ ] Add local upload storage handling
-- [ ] Return structured API responses
+- [x] Create FastAPI project structure
+- [x] Add environment settings
+- [x] Configure CORS
+- [x] Add health route
+- [x] Add generate route
+- [x] Add local upload storage handling
+- [x] Return structured API responses
 
 ## Milestone 4: Image Preprocessing
-- [ ] Validate file type and size
-- [ ] Remove background with rembg
-- [ ] Resize and normalize image
-- [ ] Save processed images
-- [ ] Return processed image metadata
+- [x] Validate file type and size
+- [x] Remove background with rembg
+- [x] Resize and normalize image
+- [x] Save processed images
+- [x] Return processed image metadata
 
 ## Milestone 5: 3D Model Generation
-- [ ] Add generation service layer
-- [ ] Choose first model integration approach
-- [ ] Pass processed image into generation pipeline
-- [ ] Export or mock `.glb` output
-- [ ] Save generated model
-- [ ] Handle generation errors cleanly
+- [x] Add generation service layer
+- [x] Choose first model integration approach
+- [x] Pass processed image into generation pipeline
+- [x] Export or mock `.glb` output
+- [x] Save generated model
+- [x] Handle generation errors cleanly
 
 ## Milestone 6: 3D Model Viewer
 - [ ] Install React Three Fiber / Three.js dependencies
